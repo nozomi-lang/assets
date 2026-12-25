@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="160" viewBox="0 0 600 160" role="img">
+  <title>nozomi</title>
+  <g transform="translate(9 9) scale(.59)">
+  <defs>
+    <linearGradient id="wing-type-light" x2="0.35" y2="1">
+      <stop stop-color="#528CCE"/>
+      <stop offset="1" stop-color="#2E5A94"/>
+    </linearGradient>
+  </defs>
+  <path fill="#1B365D" d="M8 49 Q88 42 143 103 L141 83 Q169 62 196 70 L251 32 211 89 C203 140 151 177 88 186 L28 224 54 164 Q84 163 112 139 Q60 139 16 101 L91 113 Q39 91 8 49Z"/>
+  <path fill="url(#wing-type-light)" d="M8 49 Q88 42 143 103 L141 83 Q169 62 196 70 Q170 130 112 139 Q60 139 16 101 L91 113 Q39 91 8 49Z"/>
+  <path fill="#74A8DF" d="M8 49 Q88 42 143 103 Q82 64 8 49Z"/>
+  <path fill="#E05A47" d="M211 89 C203 140 151 177 88 186 Q161 155 186 104Z"/>
+  </g>
+  <g transform="translate(186 53)" fill="#0F172A" fill-rule="evenodd">
+    <path transform="translate(0)" d="M0 62V0H15V9Q21-1 35-1C50-1 58 9 58 25V62H42V28Q42 13 30 13Q16 13 16 30V62Z"/>
+    <path transform="translate(68)" d="M31-1C12-1 0 12 0 31S12 63 31 63S62 50 62 31S50-1 31-1ZM31 13C40 13 46 20 46 31S40 49 31 49S16 42 16 31S22 13 31 13Z"/>
+    <path transform="translate(138)" d="M1 0H53V12L21 48H54V62H0V50L32 14H1Z"/>
+    <path transform="translate(200)" d="M31-1C12-1 0 12 0 31S12 63 31 63S62 50 62 31S50-1 31-1ZM31 13C40 13 46 20 46 31S40 49 31 49S16 42 16 31S22 13 31 13Z"/>
+    <path transform="translate(273)" d="M0 62V0H15V9Q21-1 34-1Q48-1 53 11Q60-1 75-1Q97-1 97 24V62H81V27Q81 13 69 13Q56 13 56 29V62H40V27Q40 13 29 13Q16 13 16 29V62Z"/>
+    <path transform="translate(383)" d="M0 0H16V62H0ZM8-9A9.5 9.5 0 1 1 8-28A9.5 9.5 0 1 1 8-9Z"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img">
+  <title>Nozomi — Ascending Kawasemi</title>
+  <defs>
+    <linearGradient id="wing-mark-dark" x2="0.35" y2="1">
+      <stop stop-color="#A1D3FF"/>
+      <stop offset="1" stop-color="#649FE3"/>
+    </linearGradient>
+  </defs>
+  <path fill="#508AD1" d="M8 49 Q88 42 143 103 L141 83 Q169 62 196 70 L251 32 211 89 C203 140 151 177 88 186 L28 224 54 164 Q84 163 112 139 Q60 139 16 101 L91 113 Q39 91 8 49Z"/>
+  <path fill="url(#wing-mark-dark)" d="M8 49 Q88 42 143 103 L141 83 Q169 62 196 70 Q170 130 112 139 Q60 139 16 101 L91 113 Q39 91 8 49Z"/>
+  <path fill="#D5ECFF" d="M8 49 Q88 42 143 103 Q82 64 8 49Z"/>
+  <path fill="#FF8168" d="M211 89 C203 140 151 177 88 186 Q161 155 186 104Z"/>
+  <path fill="#A1D3FF" d="M196 70L251 32L202 78Z M28 224L54 164L64 163Z"/>
+</svg>

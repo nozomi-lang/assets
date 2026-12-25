@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img">
+  <title>Nozomi</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .body { fill: #508AD1 }
+      .wing { fill: #A1D3FF }
+      .breast { fill: #FF8168 }
+    }
+  </style>
+  <path class="body" fill="#1B365D" d="M4 44Q84 39 140 103L138 79Q168 57 195 66L254 24L210 94Q192 169 89 188L22 232L50 161Q83 161 108 140Q54 140 10 101L91 114Q37 90 4 44Z"/>
+  <path class="wing" fill="#447DBE" d="M4 44Q84 39 140 103L138 79Q168 57 195 66Q166 126 108 140Q54 140 10 101L91 114Q37 90 4 44Z"/>
+  <path class="breast" fill="#E05A47" d="M210 94Q192 169 89 188Q154 153 177 109Z"/>
+</svg>
