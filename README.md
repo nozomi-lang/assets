@@ -14,6 +14,13 @@
 
 ## Palette
 
+Nozomi’s colours are built around **Aizome Indigo** and **Sunrise Vermilion**, tying together three parts of the language’s identity:
+
+- **Aizome Indigo (`#1B365D`) & Shinkansen Blue (`#2E5A94`):** Inspired by traditional Japanese *aizome* indigo dye and the signature blue livery of the Tokaido Shinkansen. It feels calm, fast, and deliberate—and stays clear of the oranges (Rust, OCaml, Zig, Swift), reds (Ruby), purples (Elixir), and bright corporate tech-blues already crowded across developer tools.
+- **Sunrise Vermilion (`#E05A47`):** Drawn from the real *kawasemi* kingfisher’s vivid chest and the warmth of *Nozomi* (“hope”). Used as a single restrained accent so it gives the cool indigo warmth and energy without turning noisy.
+- **Lifted Dark & Pitch-Black Variants (`#508AD1` / `#599AFF`):** Deep indigo loses its beak and tail silhouette against dark editors (`#0B1120`) and pitch-black OLED terminals (`#000000`). The dark and pitch-black marks step up body luminance and add bright sky-ice leading-edge highlights (`#D5ECFF` / `#EAF9FF`) with a warmer coral-vermilion breast (`#FF8168` / `#FF9177`) so the full bird stays sharp on every surface.
+- **Mist (`#F8FAFC`) & Ink (`#0F172A`):** Neutral paper and ink tones for light-mode backgrounds and lettering.
+
 | Role | Light | Dark | Pitch black | Monochrome |
 | --- | --- | --- | --- | --- |
 | Surface | `#F8FAFC` | `#0B1120` or `#111827` | `#000000` | Contrasting paper or screen |
