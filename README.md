@@ -62,6 +62,6 @@ Serve the favicon as SVG to preserve its dark-mode rule.
 
 ## License
 
-The Nozomi name and artwork are © Leon Mamić. You may use and share the unmodified artwork to refer to Nozomi, for example in articles, talks, videos, editor plugins and projects that use the language. You may resize it and convert it to other file formats.
+The Nozomi artwork is © Leon Mamić. You may use and share the unmodified artwork to refer to Nozomi, for example in articles, talks, videos, editor plugins and projects that use the language. You may resize it and convert it to other file formats.
 
 Please don't change the artwork, use it as the logo of your own project or product, or suggest that Nozomi made or endorses your work. For anything else, ask first by opening an issue.
