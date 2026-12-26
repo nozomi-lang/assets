@@ -59,3 +59,9 @@ Serve the favicon as SVG to preserve its dark-mode rule.
 - Leave at least one eighth of the mark’s width clear on every side. Keep the original proportions, colours and flight angle.
 - Use the bird alone at 16 px. Give the horizontal wordmark at least 96 px of width for comfortable reading.
 - Upload the full 512 × 512 avatar square. Its padding accommodates circular crops. For PNG-only services, export the full square without trimming.
+
+## License
+
+The Nozomi artwork is © Leon Mamić. You may use and share the unmodified artwork to refer to Nozomi, for example in articles, talks, videos, editor plugins and projects that use the language. You may resize it and convert it to other file formats.
+
+Please don't change the artwork, use it as the logo of your own project or product, or suggest that Nozomi made or endorses your work. For anything else, ask first by opening an issue.
